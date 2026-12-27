@@ -3,159 +3,204 @@
   "data": [
     {
       "id": "rss_0",
+      "title": "深耕基層運動 全球人壽12度獲運動推手獎肯定",
+      "description": "深耕籃球、棒球多年的全球人壽，今年再獲得運動部一一五年運動推手獎的贊助類金質獎，累積已第十二度獲得運動推手獎肯定，展現多年來支持基層體育、培育運動人才及推廣全民運動的具體成果。 秉持「因為愛 責...",
+      "link": "https://tw.sports.yahoo.com/news/%E6%B7%B1%E8%80%95%E5%9F%BA%E5%B1%A4%E9%81%8B%E5%8B%95-%E5%85%A8%E7%90%83%E4%BA%BA%E5%A3%BD12%E5%BA%A6%E7%8D%B2%E9%81%8B%E5%8B%95%E6%8E%A8%E6%89%8B%E7%8D%8E%E8%82%AF%E5%AE%9A-161114886.html",
+      "pubDate": "12/27 8:11",
+      "rawImg": "",
+      "fallbackImg": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "rss_1",
       "title": "中信特攻大屠殺  聖誕周末戰神痛失林庭謙  台新戰神隊慘遭三連敗",
       "description": "【互傳媒／記者 魏冠中／臺北 報導】戰神一哥林庭謙今天突然高掛免戰牌，臨陣少了這名平均21分的本土第一得分王，",
       "link": "https://tw.news.yahoo.com/%E4%B8%AD%E4%BF%A1%E7%89%B9%E6%94%BB%E5%A4%A7%E5%B1%A0%E6%AE%BA-%E8%81%96%E8%AA%95%E5%91%A8%E6%9C%AB%E6%88%B0%E7%A5%9E%E7%97%9B%E5%A4%B1%E6%9E%97%E5%BA%AD%E8%AC%99-%E5%8F%B0%E6%96%B0%E6%88%B0%E7%A5%9E%E9%9A%8A%E6%85%98%E9%81%AD%E4%B8%89%E9%80%A3%E6%95%97-150711662.html",
       "pubDate": "12/27 7:07",
       "rawImg": "https://media.zenfs.com/ko/hoomedia_675/2fd9de7553a88d740f6068064bd5ecd3.jpg_up.jpg",
-      "fallbackImg": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80"
+      "fallbackImg": "https://images.unsplash.com/photo-1558000143-a6217b1b3699?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_1",
+      "id": "rss_2",
       "title": "中信特攻6人得分上雙大勝台北戰神20分！本季首度單週2連勝",
       "description": "台灣職業籃球大聯盟（TPBL）2026-2027賽季第40場例行賽，今日（27日）新北中信特攻前進和平籃球館征戰，向臺北台新戰神踢館。特務軍團延續近期火燙手感，攻守兩端展現絕佳默契，透過積極防守製造對手失誤，並把握快攻機會持續擴大領先，六人得分上雙、全場繳出29次助攻，最終特攻以103比83大勝戰神，喜迎二連勝！",
       "link": "https://tw.sports.yahoo.com/news/%E4%B8%AD%E4%BF%A1%E7%89%B9%E6%94%BB6%E4%BA%BA%E5%BE%97%E5%88%86%E4%B8%8A%E9%9B%99%E5%A4%A7%E5%8B%9D%E5%8F%B0%E5%8C%97%E6%88%B0%E7%A5%9E20%E5%88%86-%E6%9C%AC%E5%AD%A3%E9%A6%96%E5%BA%A6%E5%96%AE%E9%80%B12%E9%80%A3%E5%8B%9D-133847010.html",
       "pubDate": "12/27 5:38",
       "rawImg": "https://media.zenfs.com/ko/taisounds_com_380/ac6ced613f98955cb8e19a4f0e6f69d9.jpg_up.jpg",
-      "fallbackImg": "https://images.unsplash.com/photo-1558000143-a6217b1b3699?auto=format&fit=crop&w=1200&q=80"
+      "fallbackImg": "https://images.unsplash.com/photo-1494522855154-9297ac14b55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_2",
+      "id": "rss_3",
       "title": "外線手感冰冷命中率不到25%　高雄海神8分不敵夢想家慘遭逆轉",
       "description": "高雄全家海神職業籃球隊主場四連戰，27日「背靠背」第2戰交手福爾摩沙夢想家隊，海神外線命中率不佳41投僅10中，第3節得分反超對手，但末節沒能守成，終場99比107不敵夢想家。",
       "link": "https://tw.sports.yahoo.com/news/%E5%A4%96%E7%B7%9A%E6%89%8B%E6%84%9F%E5%86%B0%E5%86%B7%E5%91%BD%E4%B8%AD%E7%8E%87%E4%B8%8D%E5%88%B025-%E9%AB%98%E9%9B%84%E6%B5%B7%E7%A5%9E8%E5%88%86%E4%B8%8D%E6%95%B5%E5%A4%A2%E6%83%B3%E5%AE%B6%E6%85%98%E9%81%AD%E9%80%86%E8%BD%89-132924497.html",
       "pubDate": "12/27 5:29",
       "rawImg": "https://media.zenfs.com/ko/taisounds_com_380/930fd17bc64efa27320de72a8cf3a814.jpg_up.jpg",
-      "fallbackImg": "https://images.unsplash.com/photo-1494522855154-9297ac14b55f?auto=format&fit=crop&w=1200&q=80"
+      "fallbackImg": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_3",
+      "id": "rss_4",
       "title": "TPBL》揚柯維奇重返夢想家首秀犯滿 簡浩：先熟悉TPBL節奏",
       "description": "福爾摩沙夢想家今天以107：99力退高雄海神，近期重返夢想家的洋將揚科維奇繳出5分、6籃板，但吞下6犯畢業。夢想家主帥簡浩表示，希望他從防守做起，第一戰先讓他熟悉一下TPBL節奏和夢想家的球風。揚科維奇過去曾效力夢想家，之後也曾加入PLG富邦勇士、洋基工程方舟，近期又重返夢想家。提到揚科維奇犯滿離場",
       "link": "https://tw.sports.yahoo.com/news/tpbl-%E6%8F%9A%E6%9F%AF%E7%B6%AD%E5%A5%87%E9%87%8D%E8%BF%94%E5%A4%A2%E6%83%B3%E5%AE%B6%E9%A6%96%E7%A7%80%E7%8A%AF%E6%BB%BF-%E7%B0%A1%E6%B5%A9-%E5%85%88%E7%86%9F%E6%82%89tpbl%E7%AF%80%E5%A5%8F-130154595.html",
       "pubDate": "12/27 5:01",
       "rawImg": "",
-      "fallbackImg": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1200&q=80"
+      "fallbackImg": "https://images.unsplash.com/photo-1508344928928-7137b29de216?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_4",
+      "id": "rss_5",
       "title": "韓職「通膨」溢價大約頻出　韓媒憂心質疑國際競爭力下滑：真的值這個價？",
       "description": "韓國職棒（KBO）今年球季結束後格外熱鬧，光是這個月就出現了2張超過300億韓元的大型合約，掀起一波「合約通膨」現象，但也引發外界對球員身價是否合理的質疑，韓媒更質疑國內棒球水平在國際賽場缺乏競爭力的擔憂。",
       "link": "https://tw.sports.yahoo.com/news/%E9%9F%93%E8%81%B7-%E9%80%9A%E8%86%A8-%E6%BA%A2%E5%83%B9%E5%A4%A7%E7%B4%84%E9%A0%BB%E5%87%BA-%E9%9F%93%E5%AA%92%E6%86%82%E5%BF%83%E8%B3%AA%E7%96%91%E5%9C%8B%E9%9A%9B%E7%AB%B6%E7%88%AD%E5%8A%9B%E4%B8%8B%E6%BB%91-%E7%9C%9F%E7%9A%84%E5%80%BC%E9%80%99%E5%80%8B%E5%83%B9-125219047.html",
       "pubDate": "12/27 4:52",
       "rawImg": "https://media.zenfs.com/zh-tw/taisounds_com_380/b045066d6b5065a6ceb1e1600c845aec.jpg_up.jpg",
-      "fallbackImg": "https://images.unsplash.com/photo-1508344928928-7137b29de216?auto=format&fit=crop&w=1200&q=80"
+      "fallbackImg": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_5",
+      "id": "rss_6",
       "title": "TPBL／感謝戰神找來林庭謙 謝銘駿：給我很多不同想法",
       "description": "去年以19歲之齡挑戰職籃的台北台新戰神後衛謝銘駿，今天對上新北中信特攻拿下本季新高12分，儘管球隊最終以83：103輸球，他仍感謝台新球團簽下中華隊國手林庭謙，讓他可以從旁學習。 國中畢業就旅外...",
       "link": "https://tw.sports.yahoo.com/news/tpbl-%E6%84%9F%E8%AC%9D%E6%88%B0%E7%A5%9E%E6%89%BE%E4%BE%86%E6%9E%97%E5%BA%AD%E8%AC%99-%E8%AC%9D%E9%8A%98%E9%A7%BF-%E7%B5%A6%E6%88%91%E5%BE%88%E5%A4%9A%E4%B8%8D%E5%90%8C%E6%83%B3%E6%B3%95-122417877.html",
       "pubDate": "12/27 4:24",
       "rawImg": "",
-      "fallbackImg": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "id": "rss_6",
-      "title": "TPBL／被搶20個進攻籃板還贏 特攻總教練直呼誇張",
-      "description": "新北中信特攻今天在6人得分兩位數發揮下，以103：83大勝台北台新戰神，不過特攻總教練費雪對團隊的籃板表現不甚滿意，對於被戰神搶下20個進攻籃板還能大勝直呼誇張。 費雪提到，戰神是「背靠背」出賽...",
-      "link": "https://tw.sports.yahoo.com/news/tpbl-%E8%A2%AB%E6%90%B620%E5%80%8B%E9%80%B2%E6%94%BB%E7%B1%83%E6%9D%BF%E9%82%84%E8%B4%8F-%E7%89%B9%E6%94%BB%E7%B8%BD%E6%95%99%E7%B7%B4%E7%9B%B4%E5%91%BC%E8%AA%87%E5%BC%B5-121156327.html",
-      "pubDate": "12/27 4:11",
-      "rawImg": "",
       "fallbackImg": "https://images.unsplash.com/photo-1558000143-a6217b1b3699?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "id": "rss_7",
-      "title": "TPBL阿巴西19分、連2場9助攻　特攻作客輕取戰神",
-      "description": "（中央社記者黎建忠台北27日電）台灣職籃TPBL新北中信特攻今天作客台北台新戰神，靠著6人得分達雙位數，其中阿巴西貢獻19分及追平本季新高的9助攻，終場以103比83擊敗缺少得分主力林庭謙的戰神。",
-      "link": "https://tw.sports.yahoo.com/news/tpbl%E9%98%BF%E5%B7%B4%E8%A5%BF19%E5%88%86-%E9%80%A32%E5%A0%B49%E5%8A%A9%E6%94%BB-%E7%89%B9%E6%94%BB%E4%BD%9C%E5%AE%A2%E8%BC%95%E5%8F%96%E6%88%B0%E7%A5%9E-121136484.html",
+      "title": "TPBL／被搶20個進攻籃板還贏 特攻總教練直呼誇張",
+      "description": "新北中信特攻今天在6人得分兩位數發揮下，以103：83大勝台北台新戰神，不過特攻總教練費雪對團隊的籃板表現不甚滿意，對於被戰神搶下20個進攻籃板還能大勝直呼誇張。 費雪提到，戰神是「背靠背」出賽...",
+      "link": "https://tw.sports.yahoo.com/news/tpbl-%E8%A2%AB%E6%90%B620%E5%80%8B%E9%80%B2%E6%94%BB%E7%B1%83%E6%9D%BF%E9%82%84%E8%B4%8F-%E7%89%B9%E6%94%BB%E7%B8%BD%E6%95%99%E7%B7%B4%E7%9B%B4%E5%91%BC%E8%AA%87%E5%BC%B5-121156327.html",
       "pubDate": "12/27 4:11",
       "rawImg": "",
       "fallbackImg": "https://images.unsplash.com/photo-1494522855154-9297ac14b55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "id": "rss_8",
+      "title": "TPBL阿巴西19分、連2場9助攻　特攻作客輕取戰神",
+      "description": "（中央社記者黎建忠台北27日電）台灣職籃TPBL新北中信特攻今天作客台北台新戰神，靠著6人得分達雙位數，其中阿巴西貢獻19分及追平本季新高的9助攻，終場以103比83擊敗缺少得分主力林庭謙的戰神。",
+      "link": "https://tw.sports.yahoo.com/news/tpbl%E9%98%BF%E5%B7%B4%E8%A5%BF19%E5%88%86-%E9%80%A32%E5%A0%B49%E5%8A%A9%E6%94%BB-%E7%89%B9%E6%94%BB%E4%BD%9C%E5%AE%A2%E8%BC%95%E5%8F%96%E6%88%B0%E7%A5%9E-121136484.html",
+      "pubDate": "12/27 4:11",
+      "rawImg": "",
+      "fallbackImg": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "rss_9",
       "title": "TPBL》特攻20分差大勝戰神 主帥費雪仍點出需改進的問題",
       "description": "TPBL新北中信特攻今在對方一哥林庭謙無法上場之下，6人得分超過雙位數，以103：83輕取台北台新戰神，收下2連勝，主帥費雪賽後指出，團隊雖然在防守與助攻數上表現值得肯定，但籃板數上少了對手20個，卡位是接下來待解決的問題。特攻此役團隊命中率53.5%，外線30投11中，團隊傳出29次助攻，逼出戰神",
       "link": "https://tw.sports.yahoo.com/news/tpbl-%E7%89%B9%E6%94%BB20%E5%88%86%E5%B7%AE%E5%A4%A7%E5%8B%9D%E6%88%B0%E7%A5%9E-%E4%B8%BB%E5%B8%A5%E8%B2%BB%E9%9B%AA%E4%BB%8D%E9%BB%9E%E5%87%BA%E9%9C%80%E6%94%B9%E9%80%B2%E7%9A%84%E5%95%8F%E9%A1%8C-120540371.html",
       "pubDate": "12/27 4:05",
       "rawImg": "https://media.zenfs.com/ko/libertytimes_786/bf8dae8519c8b7ac8261cdc1e95383d6.jpg_up.jpg",
-      "fallbackImg": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1200&q=80"
+      "fallbackImg": "https://images.unsplash.com/photo-1508344928928-7137b29de216?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_9",
+      "id": "rss_10",
       "title": "TPBL特攻擊敗戰神（3） (圖)",
       "description": "台灣職業籃球大聯盟（TPBL）新北中信特攻27日作客台北和平籃球館與台北台新戰神交手，終場特攻以103比83勝出，其中洋將法拉帝（Vladimir Brodziansky）（藍衣）挹注15分。",
       "link": "https://tw.sports.yahoo.com/news/tpbl%E7%89%B9%E6%94%BB%E6%93%8A%E6%95%97%E6%88%B0%E7%A5%9E-3-%E5%9C%96-115923225.html",
       "pubDate": "12/27 3:59",
       "rawImg": "https://media.zenfs.com/zh-tw/cna.com.tw/dfb304f3570fa9308ddbd9e824743893.jpg",
-      "fallbackImg": "https://images.unsplash.com/photo-1508344928928-7137b29de216?auto=format&fit=crop&w=1200&q=80"
+      "fallbackImg": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_10",
+      "id": "rss_11",
       "title": "TPBL特攻擊敗戰神（2） (圖)",
       "description": "台灣職業籃球大聯盟（TPBL）新北中信特攻27日到台北和平籃球館踢館台北台新戰神，特攻主力阿巴西（中）拿下19分，傳出9次助攻，助隊最終以103比83擊敗戰神。",
       "link": "https://tw.sports.yahoo.com/news/tpbl%E7%89%B9%E6%94%BB%E6%93%8A%E6%95%97%E6%88%B0%E7%A5%9E-2-%E5%9C%96-115621450.html",
       "pubDate": "12/27 3:56",
       "rawImg": "https://media.zenfs.com/ko/cna.com.tw/34270f5f5d56e2a578f58155c5d7c4f5.jpg",
-      "fallbackImg": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80"
+      "fallbackImg": "https://images.unsplash.com/photo-1558000143-a6217b1b3699?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_11",
+      "id": "rss_12",
       "title": "TPBL特攻擊敗戰神（1） (圖)",
       "description": "台灣職業籃球大聯盟（TPBL）27日在台北和平籃球館由新北中信特攻交手台北台新戰神，終場特攻以103比83獲勝，陣中洋將猛士（Clay Mounce）（中藍衣）拿下24分、6籃板。",
       "link": "https://tw.sports.yahoo.com/news/tpbl%E7%89%B9%E6%94%BB%E6%93%8A%E6%95%97%E6%88%B0%E7%A5%9E-1-%E5%9C%96-115219019.html",
       "pubDate": "12/27 3:52",
       "rawImg": "https://media.zenfs.com/vi/cna.com.tw/cc4c0d5dff449f59dc57bbded69b9fc7.jpg",
-      "fallbackImg": "https://images.unsplash.com/photo-1558000143-a6217b1b3699?auto=format&fit=crop&w=1200&q=80"
+      "fallbackImg": "https://images.unsplash.com/photo-1494522855154-9297ac14b55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_12",
+      "id": "rss_13",
       "title": "TPBL戰神交手特攻（2） (圖)",
       "description": "台灣職業籃球大聯盟（TPBL）台北台新戰神27日在主場台北和平籃球館迎戰新北中信特攻，戰神球員葛瑞菲（Bryan Griffin）（白衣）貢獻13分、8籃板，可惜無緣助隊拿下勝利。",
       "link": "https://tw.sports.yahoo.com/news/tpbl%E6%88%B0%E7%A5%9E%E4%BA%A4%E6%89%8B%E7%89%B9%E6%94%BB-2-%E5%9C%96-114714603.html",
       "pubDate": "12/27 3:47",
       "rawImg": "https://media.zenfs.com/vi/cna.com.tw/829bb5c50dd556845e06c543fd499b15.jpg",
-      "fallbackImg": "https://images.unsplash.com/photo-1494522855154-9297ac14b55f?auto=format&fit=crop&w=1200&q=80"
+      "fallbackImg": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_13",
+      "id": "rss_14",
       "title": "TPBL》特攻勝率回到5成 戰神苦吞3連敗",
       "description": "台北台新戰神27日在主場迎戰新北中信特攻，主力球星林庭謙右膝不適掛免戰牌，讓球隊少了20分左右的進攻火力，特攻此役則是得分點分散，包括先發五虎共6名球員得分雙位數，特攻上半場打完就累積18分領先優勢，下半場維持大幅領先，最終特攻103比83帶走勝利，戰績6勝6敗、勝率回到5成，戰神則苦吞3連敗。",
       "link": "https://tw.sports.yahoo.com/news/tpbl-%E7%89%B9%E6%94%BB%E5%8B%9D%E7%8E%87%E5%9B%9E%E5%88%B05%E6%88%90-%E6%88%B0%E7%A5%9E%E8%8B%A6%E5%90%9E3%E9%80%A3%E6%95%97-114322575.html",
       "pubDate": "12/27 3:43",
       "rawImg": "",
-      "fallbackImg": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1200&q=80"
+      "fallbackImg": "https://images.unsplash.com/photo-1508344928928-7137b29de216?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_14",
+      "id": "rss_15",
       "title": "TPBL戰神交手特攻（1） (圖)",
       "description": "台灣職業籃球大聯盟（TPBL）27日在台北和平籃球館由台北台新戰神交手新北中信特攻，終場戰神以83比103吞敗，陣中球員馬利（Marin Marić）（白衣）拿下全隊最高的22分，外帶18籃板。",
       "link": "https://tw.sports.yahoo.com/news/tpbl%E6%88%B0%E7%A5%9E%E4%BA%A4%E6%89%8B%E7%89%B9%E6%94%BB-1-%E5%9C%96-114312274.html",
       "pubDate": "12/27 3:43",
       "rawImg": "https://media.zenfs.com/zh-tw/cna.com.tw/a8f9dbc309c41a17940b261244b3864d.jpg",
-      "fallbackImg": "https://images.unsplash.com/photo-1508344928928-7137b29de216?auto=format&fit=crop&w=1200&q=80"
+      "fallbackImg": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_15",
+      "id": "rss_16",
       "title": "TPBL》林庭謙因傷無法上場戰神慘敗 阿巴西19分、9助攻率特攻2連勝",
       "description": "TPBL新北中信特攻今在對方一哥林庭謙無法上場之下，6人得分超過雙位數，以103：83輕取台北台新戰神，收下2連勝。特攻此役上半場就有4人得分超過雙位數，前兩節團隊命中率58.1%，以阿巴西14分最佳，帶著64：46大幅優勢進入下半場，戰神以馬利12分最高。",
       "link": "https://tw.sports.yahoo.com/news/tpbl-%E6%9E%97%E5%BA%AD%E8%AC%99%E5%9B%A0%E5%82%B7%E7%84%A1%E6%B3%95%E4%B8%8A%E5%A0%B4%E6%88%B0%E7%A5%9E%E6%85%98%E6%95%97-%E9%98%BF%E5%B7%B4%E8%A5%BF19%E5%88%86-9%E5%8A%A9%E6%94%BB%E7%8E%87%E7%89%B9%E6%94%BB2%E9%80%A3%E5%8B%9D-113727099.html",
       "pubDate": "12/27 3:37",
       "rawImg": "https://media.zenfs.com/ca/libertytimes_786/dcf34693bab827b4d3083cc69fa4696b.jpg_up.jpg",
-      "fallbackImg": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "id": "rss_16",
-      "title": "TPBL／得分王林庭謙缺陣 戰神被特攻血洗20分",
-      "description": "台北台新戰神耶誕節連假主場迎敵，但球隊「得分王」林庭謙首度因傷缺陣，第二得分點麥基又熄火，第二節被來訪的新北中信特攻一波帶走，最終以83：103吞下主場「背靠背」連敗。 本季加盟戰神的林庭謙，開...",
-      "link": "https://tw.sports.yahoo.com/news/tpbl-%E5%BE%97%E5%88%86%E7%8E%8B%E6%9E%97%E5%BA%AD%E8%AC%99%E7%BC%BA%E9%99%A3-%E6%88%B0%E7%A5%9E%E8%A2%AB%E7%89%B9%E6%94%BB%E8%A1%80%E6%B4%9720%E5%88%86-112850819.html",
-      "pubDate": "12/27 3:28",
-      "rawImg": "",
       "fallbackImg": "https://images.unsplash.com/photo-1558000143-a6217b1b3699?auto=format&fit=crop&w=1200&q=80"
     },
     {
       "id": "rss_17",
+      "title": "台日高中棒球交流賽》鄭育丞「捕」刀 賞神奈川2連敗",
+      "description": "平鎮11安 擊潰對手\r\n\r\n\r\n\r\n\r\n〔記者羅志朋／新北報導〕平鎮高中昨在台日高中棒球交流賽敲出11支安打，投手群也有效壓制，最終以7：1擊敗以橫濱高校為主體的神奈川聯隊。加上前天0：1不敵穀保家商，神奈川聯隊來台交流以2連敗收場，監督村田浩明認為，平鎮、穀保實力強勁，若參加日本甲子園高校比賽，應…",
+      "link": "https://sports.ltn.com.tw/news/paper/1783974",
+      "pubDate": "12/27 21:30",
+      "rawImg": "",
+      "fallbackImg": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "rss_18",
+      "title": "TPBL》林俊吉飆30分 夢想家送走海神",
+      "description": "馬建豪砍關鍵三分球\r\n\r\n〔記者粘藐云／高雄報導〕衛冕軍福爾摩沙夢想家昨作客港都，後衛林俊吉飆本季新高30分，加上傷癒回歸的馬建豪在終場前40秒砍進關鍵三分球，終場以107：99擊退高雄海神收下2連勝。\r\n\r\n夢想家開季狀態不如預期，戰績敬陪末座，近期受到傷病問題影響，林俊吉透露，本週只剩下10到1…",
+      "link": "https://sports.ltn.com.tw/news/paper/1783976",
+      "pubDate": "12/27 21:30",
+      "rawImg": "",
+      "fallbackImg": "https://images.unsplash.com/photo-1558000143-a6217b1b3699?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "rss_19",
+      "title": "TPBL》少了頭號「戰神」 阿巴西帶頭踢館",
+      "description": "特攻攀上聯盟第3\r\n\r\n〔記者盧養宣／台北報導〕TPBL中信特攻昨在對方一哥林庭謙無法上場下，6人得分超過雙位數，以103：83輕取台新戰神，收下2連勝，戰績6勝6敗攀上聯盟第3名。\r\n\r\n特攻團隊命中率53.5%，三分線30投11中，一度領先27分，猛士24分、6籃板，阿巴西本土最高19分，另有9…",
+      "link": "https://sports.ltn.com.tw/news/paper/1783975",
+      "pubDate": "12/27 21:30",
+      "rawImg": "",
+      "fallbackImg": "https://images.unsplash.com/photo-1494522855154-9297ac14b55f?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "rss_20",
+      "title": "魔鷹可望續留台鋼 拚全壘打王4連霸",
+      "description": "挑戰中職史無前例壯舉\r\n\r\n\r\n〔記者倪婉君／台北報導〕台鋼雄鷹昨凌晨宣布簽下日籍新洋投阿部翔太，引發網路熱議，而球迷最關心的人氣洋砲魔鷹，據本報掌握，他和台鋼的新約洽談順利，明年有望續留，挑戰中職史無前例的全壘打王4連霸壯舉。\r\n\r\n\r\n35歲的魔鷹自2024年台鋼加入一軍戰場以來，就是隊史首名洋…",
+      "link": "https://sports.ltn.com.tw/news/paper/1783972",
+      "pubDate": "12/27 21:30",
+      "rawImg": "",
+      "fallbackImg": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "rss_21",
+      "title": "台鋼網羅阿部翔太 隊史第5位日投",
+      "description": "〔記者龔乃玠／台北報導〕台鋼雄鷹昨宣布網羅日籍右投阿部翔太，成為明年第一號定案洋將、隊史第5位日籍洋投，也是唯一嘗過日本大賽冠軍滋味的選手，他表示，為了幫助台鋼奪下隊史首座總冠軍，將會全力以赴。\r\n\r\n台鋼成軍以來找不少日籍洋投，包括小野寺賢人、吉田一将、笠原祥太郎和櫻井周斗，阿部是第5人，台鋼球團…",
+      "link": "https://sports.ltn.com.tw/news/paper/1783973",
+      "pubDate": "12/27 21:30",
+      "rawImg": "",
+      "fallbackImg": "https://images.unsplash.com/photo-1508344928928-7137b29de216?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "rss_22",
       "title": "TPBL》努力向「真的很厲害的」林庭謙取經！謝銘駿：謝謝台新把他找來",
       "description": "TPBL台北台新戰神今以83：103不敵新北中信特攻，近期苦吞3連敗，二年級生謝銘駿今天攻下本季新高12分，他表示，在場上給自己的目標仍是從防守做起，也提到本季加盟的後衛...…",
       "link": "https://sports.ltn.com.tw/news/breakingnews/5685276",
@@ -164,7 +209,7 @@
       "fallbackImg": "https://images.unsplash.com/photo-1494522855154-9297ac14b55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_18",
+      "id": "rss_23",
       "title": "日職》佐藤輝明旅美成最大刺激！牧秀悟坦言想挑戰大聯盟：一年比一年強烈",
       "description": "橫濱DeNA重砲牧秀悟過往曾表態想要挑戰大聯盟，今天受訪坦言，旅美的想法一年比一年還要強烈。\n\n\n現年28歲的牧秀悟本季例行賽出賽108場，敲出生涯單季新高的30轟，貢獻7...…",
       "link": "https://sports.ltn.com.tw/news/breakingnews/5685258",
@@ -173,7 +218,7 @@
       "fallbackImg": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_19",
+      "id": "rss_24",
       "title": "TPBL》邱子軒繳傷癒回歸後得分新高 主帥齊科點出落敗問題",
       "description": "高雄海神今天以99：107不敵福爾摩沙夢想家，無緣在自家主場收下2連勝。對於球隊表現，海神總教練齊科認為，球隊在比賽後段執行力不夠到位，因而錯失贏球的機會。\n\n\n海...…",
       "link": "https://sports.ltn.com.tw/news/breakingnews/5685237",
@@ -182,7 +227,7 @@
       "fallbackImg": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_20",
+      "id": "rss_25",
       "title": "台日高中交流賽》平鎮鐵捕鄭育丞獲日監督稱讚  「跟日職捕手很像」",
       "description": "台日高中棒球交流賽，今天平鎮高中以7：1擊敗神奈川聯隊，平鎮高三的鄭育丞擔任先發捕手，單場3支1，打下1分打點，對方發動兩次盜壘都遭他阻殺出局，攻守兩端都有亮眼表現...…",
       "link": "https://sports.ltn.com.tw/news/breakingnews/5685227",
@@ -191,7 +236,7 @@
       "fallbackImg": "https://images.unsplash.com/photo-1558000143-a6217b1b3699?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_21",
+      "id": "rss_26",
       "title": "台日高中交流賽》如果平鎮、穀保打甲子園  日本監督大膽假設",
       "description": "以橫濱高校為主體的神奈川聯隊，來台兩場交流賽分別以0：1遭穀保家商完封、1：7不敵平鎮高中，兩場交流賽全敗。\n\n\n穀保和平鎮是國內青棒兩大強權，如果征戰日本甲子園高校棒球...…",
       "link": "https://sports.ltn.com.tw/news/breakingnews/5685218",
@@ -200,7 +245,7 @@
       "fallbackImg": "https://images.unsplash.com/photo-1494522855154-9297ac14b55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_22",
+      "id": "rss_27",
       "title": "TPBL》前役對海神拿0分今飆本季新高 林俊吉談改變的關鍵",
       "description": "福爾摩沙夢想家今天作客高雄海神，後衛林俊吉飆出本季新高30分，助隊以107：99收下2連勝。談到今天這一戰自己積極進攻，阿吉表示，因為最近傷病問題嚴重，練球的人也不多，教...…",
       "link": "https://sports.ltn.com.tw/news/breakingnews/5685208",
@@ -209,7 +254,7 @@
       "fallbackImg": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_23",
+      "id": "rss_28",
       "title": "台日高中交流賽》平鎮、穀保真的強！  有一幕震撼日本監督",
       "description": "2026年台日高中棒球交流賽落幕，為了紀念明治神宮外苑創建100週年，日本特別組成神奈川縣高校選拔隊（神奈川聯隊），陣中20名球員有15人來自橫濱高校，昨天神奈川聯隊以0...…",
       "link": "https://sports.ltn.com.tw/news/breakingnews/5685206",
@@ -218,7 +263,7 @@
       "fallbackImg": "https://images.unsplash.com/photo-1508344928928-7137b29de216?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_24",
+      "id": "rss_29",
       "title": "台日高中交流賽》劉任右熱了老半天沒上場  原因曝光！",
       "description": "平鎮高中今天面對以橫濱高校為主體的神奈川聯隊，平鎮全場敲11支安打，加上投手群有效壓制對方打線，最終平鎮就以7：1擊敗神奈川聯隊，台日高中棒球交流賽神奈川聯隊兩戰全...…",
       "link": "https://sports.ltn.com.tw/news/breakingnews/5685195",
@@ -227,7 +272,7 @@
       "fallbackImg": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_25",
+      "id": "rss_30",
       "title": "TPBL》林俊吉砍本季新高30分 夢想家擊退海神收2連勝",
       "description": "福爾摩沙夢想家今天作客高雄海神，林俊吉繳出本季新高30分，加上馬建豪在最後關頭飆進重要三分球，率隊以107：99獲勝。\n\n\n海神前役在貝西里猛砍40分帶領下擊敗新竹攻城獅...…",
       "link": "https://sports.ltn.com.tw/news/breakingnews/5685160",
@@ -236,7 +281,7 @@
       "fallbackImg": "https://images.unsplash.com/photo-1558000143-a6217b1b3699?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_26",
+      "id": "rss_31",
       "title": "TPBL》戰神噩耗！林庭謙右膝不適無法上場",
       "description": "TPBL台北台新戰神今在主場迎戰新北中信特攻，林庭謙昨因傷提前退場，今雖進入登錄名單，但因右膝不適無法上場。\n\n\n林庭謙本季返台加盟戰神，不過效應未反映在戰績上，今賽前以...…",
       "link": "https://sports.ltn.com.tw/news/breakingnews/5685132",
@@ -245,7 +290,7 @@
       "fallbackImg": "https://images.unsplash.com/photo-1494522855154-9297ac14b55f?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_27",
+      "id": "rss_32",
       "title": "TPBL》從日本追到台灣！洛斯柯的小球迷台灣職籃初體驗",
       "description": "高雄海神這季網羅過去效力日本職籃的洋將洛斯柯，他也繳出場均26.2分、10.4籃板亮眼數據。由於他自2018年起赴日打拚，在當地累積不少球迷，今天有一名旅居日本的小球迷何...…",
       "link": "https://sports.ltn.com.tw/news/breakingnews/5685062",
@@ -254,7 +299,7 @@
       "fallbackImg": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_28",
+      "id": "rss_33",
       "title": "棒球》大聯盟生涯賺17億台幣！前道奇球星普伊格申請破產恐遭駁回",
       "description": "來自古巴的前道奇明星外野手普伊格（Yasiel Puig）今年7月曾向佛羅里達州聯邦破產法院申請破產，但他在4月轉戰加拿大職業棒球聯盟多倫多楓葉隊，並未公開合約細節。根據美...…",
       "link": "https://sports.ltn.com.tw/news/breakingnews/5685018",
@@ -263,7 +308,7 @@
       "fallbackImg": "https://images.unsplash.com/photo-1508344928928-7137b29de216?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_29",
+      "id": "rss_34",
       "title": "棒球》觸身球風波讓名將莫里納收到死亡威脅 他無奈喊話：這太過分了",
       "description": "委內瑞拉冬季聯盟日前發生衝突事件，讓大聯盟名將、擔任馬加利亞內斯海人隊的總教練的莫里納（Yadier Molina）收到死亡威脅，讓他在社群媒體發文呼籲，「請停止傳送威脅我...…",
       "link": "https://sports.ltn.com.tw/news/breakingnews/5684980",
@@ -272,40 +317,13 @@
       "fallbackImg": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80"
     },
     {
-      "id": "rss_30",
+      "id": "rss_35",
       "title": "日職》「對日本球界不太好」 阪神虎名將鳥谷敬點出入札制度的問題",
       "description": "日本多名傳奇球星近日參加日本職業棒球名球會官方YouTube頻道節目，中日龍傳奇守護神岩瀨仁紀認為，日職球員透過入札制度挑戰大聯盟後，若未來重返日職卻選擇加盟其他球團，現行...…",
       "link": "https://sports.ltn.com.tw/news/breakingnews/5684896",
       "pubDate": "12/27 4:30",
       "rawImg": "",
       "fallbackImg": "https://images.unsplash.com/photo-1558000143-a6217b1b3699?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "id": "rss_31",
-      "title": "中職》阿部翔太轉戰台鋼雄鷹延續生涯 前偶像妻吐心聲：最令人開心的事",
-      "description": "前歐力士猛牛右投阿部翔太新賽季將加盟台鋼雄鷹，他近日在日本TBS電視台節目《職棒戰力外通告》中透露，有機會能拿到相當於日職支配下選手的薪水。而阿部翔太的妻子、與前NMB48...…",
-      "link": "https://sports.ltn.com.tw/news/breakingnews/5684845",
-      "pubDate": "12/27 2:40",
-      "rawImg": "",
-      "fallbackImg": "https://images.unsplash.com/photo-1494522855154-9297ac14b55f?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "id": "rss_32",
-      "title": "中職》阿部翔太加盟台鋼雄鷹 坦言曾考慮退休、用中文向台灣球迷問好",
-      "description": "遭戰力外的前歐力士猛牛右投阿部翔太，新賽季將加盟中職台鋼雄鷹。阿部翔太今天稍早在社群媒體Instagram發文，坦言曾猶豫是否要結束職業生涯，但仍想繼續打球，他也向台灣球迷...…",
-      "link": "https://sports.ltn.com.tw/news/breakingnews/5684801",
-      "pubDate": "12/27 2:11",
-      "rawImg": "",
-      "fallbackImg": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1200&q=80"
-    },
-    {
-      "id": "rss_33",
-      "title": "日職》曾禁止球員嚼口香糖！中日龍監督工藤公康：一人決定所有規則不恰當",
-      "description": "中日龍新賽季將迎來冠軍監督工藤公康，近期他接受訪問談到對於球員嚼口香糖和留鬍子的看法，工藤公康表示不打算過度干涉，「如果球團說不行，那我們也會跟著禁止。」\n\n\n日媒《中日體...…",
-      "link": "https://sports.ltn.com.tw/news/breakingnews/5684752",
-      "pubDate": "12/27 0:06",
-      "rawImg": "",
-      "fallbackImg": "https://images.unsplash.com/photo-1508344928928-7137b29de216?auto=format&fit=crop&w=1200&q=80"
     }
   ]
 }
